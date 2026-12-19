@@ -1,0 +1,8 @@
+method,ms,verifier_share
+"GPTCache (cos≥0.70), HNSW",22.426,
+"GPTCache (cos≥0.70), exact search",49.198,
+MinCache (char-set scan then cosine/HNSW),9.771,
+SafeMinCache ε=0.01,36.809,0.424
+SafeMinCache ε=0.05,35.049,0.367
+SafeMinCache ε=0.1,31.077,0.24
+SafeMinCache w/o verifier,23.577,

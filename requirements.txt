@@ -1,0 +1,14 @@
+# Versions used for the paper (Python 3.13). Newer versions should work.
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.5
+xxhash>=3.4
+faiss-cpu>=1.8
+sentence-transformers>=3.0
+huggingface_hub>=0.24
+pyarrow>=15
+matplotlib>=3.8
+# Exact versions of the paper's environment:
+# numpy==2.5.3 pandas==3.0.5 scikit-learn==1.9.1 xxhash==4.1.0 faiss-cpu==1.16.1
+# sentence-transformers==6.3.0 transformers==5.27.1 torch==2.16.0 huggingface_hub==2.8.0
+# pyarrow==26.0.1 matplotlib==3.11.2

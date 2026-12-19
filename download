@@ -1,0 +1,7 @@
+artifacts/
+figures/
+results/*.csv
+!results/paper/*.csv
+__pycache__/
+*.pyc
+.venv/
