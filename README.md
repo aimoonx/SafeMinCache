@@ -38,7 +38,7 @@ results/paper/           the result files reported in the paper
 Python 3.10 or later. A GPU is not needed.
 
 ```bash
-git clone https://github.com/<your-account>/SafeMinCache.git
+git clone https://github.com/aimoonx/SafeMinCache.git
 cd SafeMinCache
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
