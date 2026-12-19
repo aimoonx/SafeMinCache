@@ -7,7 +7,7 @@ authors:
   - family-names: "Vafaei Jahan"
     given-names: "Majid"
     affiliation: "Department of Computer Software Engineering, Islamic Azad University, Mashhad Branch, Mashhad, Iran"
-repository-code: "https://github.com/<your-account>/SafeMinCache"
+repository-code: "https://github.com/aimoonx/SafeMinCache"
 preferred-citation:
   type: article
   title: "SafeMinCache: Risk-controlled hierarchical caching for LLM chatbots with lexical, semantic and slot-level evidence"
